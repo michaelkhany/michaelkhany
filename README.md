@@ -1,70 +1,133 @@
-# Hello 👋
+# `Hello, world!` 👋
 
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=michaelkhany.michaelkhany)
-[![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=102)](https://github.com/ellerbrock/open-source-badge/)
-[![MIT Licence](https://badges.frapsoft.com/os/mit/mit.svg?v=103)](https://opensource.org/licenses/mit-license.php)
+### Dr. Michael Bidollahkhani · Researcher & Engineer
 
+**Artificial Intelligence / Intelligent Infrastructure Systems / Dependable Computing**
+
+[![GitHub](https://img.shields.io/badge/GitHub-MichaelKhany-181717?style=flat-square&logo=github)](https://github.com/MichaelKhany)
+[![SYNCHANGE](https://img.shields.io/badge/SYNCHANGE-Virtual_Lab-2ea44f?style=flat-square)](https://synchange.com/)
+[![Doctorate](https://img.shields.io/badge/Dr._rer._nat.-Computer_Science-5965a8?style=flat-square)](https://doi.org/10.53846/goediss-12395)
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=michaelkhany.gitlab-profile)
 
 ```python
-#!/usr/bin/python
-# -*- coding: utf-8 -*-
+#!/usr/bin/env python3
+
 class ResearchEngineer:
-    def __init__(self):
-        self.name = "Michael B.Kh."
-        self.role = "Computer Engineer and Researcher"
-        self.language_spoken = ["fa_IR", "en_US", "tr_TR"]
+    name = "Dr. Michael Bidollahkhani"
+    degree = "Dr. rer. nat."
+    interests = {
+        "AI": ["machine learning", "autonomous agents"],
+        "Systems": ["HPC", "cloud", "edge", "dependability"],
+        "Research": ["partial observability", "predictive maintenance"]
+    }
+    lab = "https://synchange.com"
+    languages = ["fa", "en", "tr"]
+
+    def mission(self):
+        return "Make complex computing systems more intelligent and dependable."
+
     def say_hi(self):
-        print("Thanks for dropping by, hope you find some of my work interesting.")
+        print("Thanks for dropping by. Stay curious, keep building!")
+
 me = ResearchEngineer()
 me.say_hi()
 ```
 
-## 🔧 Technologies & Tools
+## `~/research`
 
-![](https://img.shields.io/badge/OS-Linux-informational?style=flat&logo=linux&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Editor-VS_Code-informational?style=flat&logo=visual-studio-code&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=Python&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Code-CSharp-informational?style=flat&logo=CSharp&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Code-CPlusPlus-informational?style=flat&logo=CPlusPlus&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Code-C-informational?style=flat&logo=C&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Code-Delphi-informational?style=flat&logo=Delphi&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Code-Pascal-informational?style=flat&logo=Pascal&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Code-JavaScript-informational?style=flat&logo=javascript&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Code-Php-informational?style=flat&logo=php&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Shell-Bash-informational?style=flat&logo=gnu-bash&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Tools-PostgreSQL-informational?style=flat&logo=postgresql&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Tools-Bootstrap-informational?style=flat&logo=Bootstrap&logoColor=white&color=6aa6f8)
+I work on the design of intelligent computing infrastructures that can observe, reason about and adapt to their operational environments, even when evidence is incomplete.
 
-<!-- ## &#x1f4c8; GitHub Stats
-<a href="https://github.com/Michaelkhany/Michaelkhany">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=michaelkhany&hide=c%2B%2B,c,matlab,assembly&title_color=6aa6f8&text_color=8a919a&icon_color=6aa6f8&bg_color=22272e" alt="Zhenye's GitHub Stats" />
-</a>
-<a href="https://github.com/MichaelKhany/MichaelKhany">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=zhenye-na&show_icons=true&line_height=27&count_private=true&title_color=6aa6f8&text_color=8a919a&icon_color=6aa6f8&bg_color=22272e" alt="Zhenye's GitHub Stats" />
-</a> -->
+- Intelligent infrastructure systems and runtime adaptation
+- Evidence-based AI and learning under partial observability
+- Predictive maintenance, anomaly detection and system dependability
+- High-performance computing and the compute continuum
+- Autonomous AI agents and inter-agent reliability
+- Resource-efficient computing
 
-## 🏆 GitHub Trophies
+## `~/repositories` — Live project metrics
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=MichaelKhany&theme=nord&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+Public GitHub repository metrics, retrieved dynamically through Shields.io and GitHub Readme Stats.
 
+| Repository | Stars | Forks | Last commit | Open issues |
+| --- | --- | --- | --- | --- |
+| [EII_cloud-Package](https://github.com/MichaelKhany/EII_cloud-Package) | [![stars](https://img.shields.io/github/stars/MichaelKhany/EII_cloud-Package?style=flat-square)](https://github.com/MichaelKhany/EII_cloud-Package/stargazers) | [![forks](https://img.shields.io/github/forks/MichaelKhany/EII_cloud-Package?style=flat-square)](https://github.com/MichaelKhany/EII_cloud-Package/forks) | [![last-commit](https://img.shields.io/github/last-commit/MichaelKhany/EII_cloud-Package?style=flat-square)](https://github.com/MichaelKhany/EII_cloud-Package/commits) | [![issues](https://img.shields.io/github/issues/MichaelKhany/EII_cloud-Package?style=flat-square)](https://github.com/MichaelKhany/EII_cloud-Package/issues) |
+| [Lightworks](https://github.com/MichaelKhany/Lightworks) | [![stars](https://img.shields.io/github/stars/MichaelKhany/Lightworks?style=flat-square)](https://github.com/MichaelKhany/Lightworks/stargazers) | [![forks](https://img.shields.io/github/forks/MichaelKhany/Lightworks?style=flat-square)](https://github.com/MichaelKhany/Lightworks/forks) | [![last-commit](https://img.shields.io/github/last-commit/MichaelKhany/Lightworks?style=flat-square)](https://github.com/MichaelKhany/Lightworks/commits) | [![issues](https://img.shields.io/github/issues/MichaelKhany/Lightworks?style=flat-square)](https://github.com/MichaelKhany/Lightworks/issues) |
+| [PixART](https://github.com/MichaelKhany/PixART) | [![stars](https://img.shields.io/github/stars/MichaelKhany/PixART?style=flat-square)](https://github.com/MichaelKhany/PixART/stargazers) | [![forks](https://img.shields.io/github/forks/MichaelKhany/PixART?style=flat-square)](https://github.com/MichaelKhany/PixART/forks) | [![last-commit](https://img.shields.io/github/last-commit/MichaelKhany/PixART?style=flat-square)](https://github.com/MichaelKhany/PixART/commits) | [![issues](https://img.shields.io/github/issues/MichaelKhany/PixART?style=flat-square)](https://github.com/MichaelKhany/PixART/issues) |
+| [Recogeometries](https://github.com/MichaelKhany/Recogeometries) | [![stars](https://img.shields.io/github/stars/MichaelKhany/Recogeometries?style=flat-square)](https://github.com/MichaelKhany/Recogeometries/stargazers) | [![forks](https://img.shields.io/github/forks/MichaelKhany/Recogeometries?style=flat-square)](https://github.com/MichaelKhany/Recogeometries/forks) | [![last-commit](https://img.shields.io/github/last-commit/MichaelKhany/Recogeometries?style=flat-square)](https://github.com/MichaelKhany/Recogeometries/commits) | [![issues](https://img.shields.io/github/issues/MichaelKhany/Recogeometries?style=flat-square)](https://github.com/MichaelKhany/Recogeometries/issues) |
+| [Ultra_Sum](https://github.com/MichaelKhany/Ultra_Sum) | [![stars](https://img.shields.io/github/stars/MichaelKhany/Ultra_Sum?style=flat-square)](https://github.com/MichaelKhany/Ultra_Sum/stargazers) | [![forks](https://img.shields.io/github/forks/MichaelKhany/Ultra_Sum?style=flat-square)](https://github.com/MichaelKhany/Ultra_Sum/forks) | [![last-commit](https://img.shields.io/github/last-commit/MichaelKhany/Ultra_Sum?style=flat-square)](https://github.com/MichaelKhany/Ultra_Sum/commits) | [![issues](https://img.shields.io/github/issues/MichaelKhany/Ultra_Sum?style=flat-square)](https://github.com/MichaelKhany/Ultra_Sum/issues) |
 
-## 🗂️ Highlight Projects
+### Featured repositories
 
-<a href="https://github.com/michaelkhany/Lightworks">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=MichaelKhany&repo=Lightworks&show_icons=true&line_height=27&title_color=6aa6f8&text_color=8a919a&icon_color=6aa6f8&bg_color=22272e" alt="Lightworks" />
-</a>
+[![EII_cloud-Package](https://github-readme-stats.vercel.app/api/pin/?username=MichaelKhany&repo=EII_cloud-Package&theme=github_dark&hide_border=true)](https://github.com/MichaelKhany/EII_cloud-Package)
 
-<a href="https://github.com/michaelkhany/PixART">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=MichaelKhany&repo=PixART&show_icons=true&line_height=27&title_color=6aa6f8&text_color=8a919a&icon_color=6aa6f8&bg_color=22272e" alt="PixART" />
-</a>
+[![Lightworks](https://github-readme-stats.vercel.app/api/pin/?username=MichaelKhany&repo=Lightworks&theme=github_dark&hide_border=true)](https://github.com/MichaelKhany/Lightworks)
 
-<a href="https://github.com/michaelkhany/Recogeometries">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=MichaelKhany&repo=Recogeometries&show_icons=true&line_height=27&title_color=6aa6f8&text_color=8a919a&icon_color=6aa6f8&bg_color=22272e" alt="Recogeometries" />
-</a>
+[![PixART](https://github-readme-stats.vercel.app/api/pin/?username=MichaelKhany&repo=PixART&theme=github_dark&hide_border=true)](https://github.com/MichaelKhany/PixART)
 
-<a href="https://github.com/michaelkhany/Ultra_Sum">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=MichaelKhany&repo=Ultra_Sum&show_icons=true&line_height=27&title_color=6aa6f8&text_color=8a919a&icon_color=6aa6f8&bg_color=22272e" alt="Ultra_Sum" />
-</a>
+[![Recogeometries](https://github-readme-stats.vercel.app/api/pin/?username=MichaelKhany&repo=Recogeometries&theme=github_dark&hide_border=true)](https://github.com/MichaelKhany/Recogeometries)
 
-<!-- ## 👨‍💻 This week, I spent my time on:
-[![Michael's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=MichaelKhany&line_height=27&title_color=6aa6f8&text_color=8a919a&icon_color=6aa6f8&bg_color=22272e)](https://github.com/anuraghazra/github-readme-stats) -->
+[Explore all public GitHub repositories](https://github.com/MichaelKhany?tab=repositories)
+
+## `~/activity` — Developer telemetry
+
+[![GitHub followers](https://img.shields.io/github/followers/MichaelKhany?style=flat-square&logo=github)](https://github.com/MichaelKhany?tab=followers)
+[![GitHub stars](https://img.shields.io/github/stars/MichaelKhany?style=flat-square&logo=github)](https://github.com/MichaelKhany)
+
+[![GitHub statistics](https://github-readme-stats.vercel.app/api?username=MichaelKhany&show_icons=true&theme=github_dark&hide_border=true)](https://github.com/MichaelKhany)
+[![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MichaelKhany&layout=compact&theme=github_dark&hide_border=true)](https://github.com/MichaelKhany?tab=repositories)
+
+[![Contribution streak](https://streak-stats.demolab.com?user=MichaelKhany&theme=github-dark-blue&hide_border=true)](https://github.com/MichaelKhany)
+
+[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=MichaelKhany&theme=github-compact&hide_border=true)](https://github.com/MichaelKhany)
+
+## `~/artifacts` — Research software & data
+
+| Artifact | Description |
+| --- | --- |
+| [EII Cloud](https://pypi.org/project/eii-cloud/) | Observability-aware evidence representation and anomaly detection |
+| [GPU Node Telemetry Dataset](https://zenodo.org/records/21932615) | Public telemetry dataset for early warning of GPU failures |
+| [Doctoral dissertation](https://doi.org/10.53846/goediss-12395) | Predictive Maintenance in Compute Continuum Systems using Scalable AI |
+| [SYNCHANGE Virtual Lab](https://synchange.com/) | Research and development environment |
+
+[![PyPI version](https://img.shields.io/pypi/v/eii-cloud?style=flat-square&logo=pypi)](https://pypi.org/project/eii-cloud/)
+[![PyPI downloads](https://img.shields.io/pypi/dm/eii-cloud?style=flat-square)](https://pypi.org/project/eii-cloud/)
+[![DOI](https://img.shields.io/badge/DOI-10.53846%2Fgoediss--12395-blue?style=flat-square)](https://doi.org/10.53846/goediss-12395)
+
+## `~/toolchain`
+
+**AI & scientific computing**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas)
+
+**Infrastructure & systems**
+
+![Linux](https://img.shields.io/badge/Linux-202020?style=flat-square&logo=linux)
+![Bash](https://img.shields.io/badge/Bash-293036?style=flat-square&logo=gnubash)
+![Slurm](https://img.shields.io/badge/Slurm-455A64?style=flat-square)
+![NVIDIA](https://img.shields.io/badge/NVIDIA-202020?style=flat-square&logo=nvidia)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Software engineering**
+
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
+![Delphi](https://img.shields.io/badge/Delphi-EE1F35?style=flat-square&logo=delphi)
+![Pascal](https://img.shields.io/badge/Pascal-455A64?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-202020?style=flat-square&logo=javascript)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Git](https://img.shields.io/badge/Git-202020?style=flat-square&logo=git)
+![GitLab](https://img.shields.io/badge/GitLab-202020?style=flat-square&logo=gitlab)
+
+## `~/connect`
+
+Open to research collaborations, scientific software development and challenging engineering problems.
+
+[GitHub](https://github.com/MichaelKhany) · [SYNCHANGE](https://synchange.com/) · [PyPI](https://pypi.org/project/eii-cloud/)
+
+```text
+$ echo "Observe. Understand. Adapt."
+Observe. Understand. Adapt.
+```
