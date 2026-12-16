@@ -1,6 +1,9 @@
 # `Hello, world!` 👋
+
 ### Dr. Michael Bidollahkhani · Researcher & Engineer
+
 **Artificial Intelligence / Intelligent Infrastructure Systems / Dependable Computing**
+
 [![GitHub](https://img.shields.io/badge/GitHub-MichaelKhany-181717?style=flat-square&logo=github)](https://github.com/MichaelKhany)
 [![SYNCHANGE](https://img.shields.io/badge/SYNCHANGE-Virtual_Lab-2ea44f?style=flat-square)](https://synchange.com/)
 [![Doctorate](https://img.shields.io/badge/Dr._rer._nat.-Computer_Science-5965a8?style=flat-square)](https://doi.org/10.53846/goediss-12395)
@@ -30,7 +33,9 @@ me.say_hi()
 ```
 
 ## `~/research`
+
 I work on the design of intelligent computing infrastructures that can observe, reason about and adapt to their operational environments, even when evidence is incomplete.
+
 - Intelligent infrastructure systems and runtime adaptation
 - Evidence-based AI and learning under partial observability
 - Predictive maintenance, anomaly detection and system dependability
@@ -39,6 +44,7 @@ I work on the design of intelligent computing infrastructures that can observe, 
 - Resource-efficient computing
 
 ## `~/repositories` — Live project metrics
+
 Public GitHub repository metrics, retrieved dynamically through Shields.io. The scheduled pipeline discovers public, non-archived, non-fork repositories and ranks the top ten by stars + forks, then stars, forks and most recent push.
 
 <!-- REPOS:START -->
@@ -61,7 +67,9 @@ _Initial order from the star-sorted repository view. Combined ranking and scores
 [Explore all public GitHub repositories](https://github.com/MichaelKhany?tab=repositories)
 
 ## `~/featured` — Research & engineering projects
+
 Selected projects reflecting my current research and engineering interests, independent of community ranking.
+
 | Repository | Domain |
 | :--- | :--- |
 | [SYNHELM](https://github.com/MichaelKhany/SYNHELM) | AI infrastructure and agent orchestration |
@@ -73,6 +81,7 @@ Selected projects reflecting my current research and engineering interests, inde
 | [hpc_anomaly_in_timeseries](https://github.com/MichaelKhany/hpc_anomaly_in_timeseries) | HPC anomaly detection |
 
 ## `~/activity` — Developer telemetry
+
 [![GitHub followers](https://img.shields.io/github/followers/MichaelKhany?style=flat-square&logo=github)](https://github.com/MichaelKhany?tab=followers)
 [![GitHub stars](https://img.shields.io/github/stars/MichaelKhany?style=flat-square&logo=github)](https://github.com/MichaelKhany)
 
@@ -84,6 +93,7 @@ Selected projects reflecting my current research and engineering interests, inde
 [![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=MichaelKhany&theme=github-compact&hide_border=true)](https://github.com/MichaelKhany)
 
 ## `~/artifacts` — Research software & data
+
 | Artifact | Description |
 | :--- | :--- |
 | [EII Cloud](https://pypi.org/project/eii-cloud/) | Observability-aware evidence representation and anomaly detection |
@@ -96,12 +106,15 @@ Selected projects reflecting my current research and engineering interests, inde
 [![DOI](https://img.shields.io/badge/DOI-10.53846%2Fgoediss--12395-blue?style=flat-square)](https://doi.org/10.53846/goediss-12395)
 
 ## `~/toolchain`
+
 **AI & scientific computing**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas)
 
 **Infrastructure & systems**
+
 ![Linux](https://img.shields.io/badge/Linux-202020?style=flat-square&logo=linux)
 ![Bash](https://img.shields.io/badge/Bash-293036?style=flat-square&logo=gnubash)
 ![Slurm](https://img.shields.io/badge/Slurm-455A64?style=flat-square)
@@ -109,6 +122,7 @@ Selected projects reflecting my current research and engineering interests, inde
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 **Software engineering**
+
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
@@ -120,7 +134,9 @@ Selected projects reflecting my current research and engineering interests, inde
 ![GitLab](https://img.shields.io/badge/GitLab-202020?style=flat-square&logo=gitlab)
 
 ## `~/connect`
+
 Open to research collaborations, scientific software development and challenging engineering problems.
+
 [GitHub](https://github.com/MichaelKhany) · [SYNCHANGE](https://synchange.com/) · [PyPI](https://pypi.org/project/eii-cloud/)
 
 ```text
