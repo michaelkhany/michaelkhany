@@ -21,7 +21,7 @@ class ResearchEngineer:
         "Research": ["partial observability", "predictive maintenance"]
     }
     lab = "https://synchange.com"
-    languages = ["fa", "en", "tr"]
+    languages = ["fa", "en", "tr", "de"]
 
     def mission(self):
         return "Make complex computing systems more intelligent and dependable."
